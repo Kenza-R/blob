@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <link rel="stylesheet" href="blob.css" />
+</head>
+<body>
+  <div id="root" class="root">
+    <div id="bubble" class="bubble hidden" aria-hidden="true">
+      <div class="bubble-inner">
+        <div id="bubble-reply" class="bubble-reply hidden"></div>
+        <form id="bubble-form" class="bubble-form">
+          <input
+            id="bubble-input"
+            type="text"
+            placeholder="Say something..."
+            autocomplete="off"
+            spellcheck="true"
+          />
+          <button id="bubble-mic" type="button" class="icon-btn" title="Record voice" aria-label="Record voice">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 14a3 3 0 0 0 3-3V6a3 3 0 1 0-6 0v5a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.71V21h2v-3.29A7 7 0 0 0 19 11h-2z"/></svg>
+          </button>
+          <button id="bubble-stop" type="button" class="icon-btn stop hidden" title="Stop" aria-label="Stop">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="1.5"/></svg>
+          </button>
+          <button id="bubble-send" type="submit" class="icon-btn send" title="Send" aria-label="Send">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.4 20.6 21 12 3.4 3.4l2.8 7.2L16 12l-9.8 1.4-2.8 7.2z"/></svg>
+          </button>
+        </form>
+      </div>
+      <div class="bubble-tail" aria-hidden="true"></div>
+    </div>
+
+    <div id="blob" class="blob standby" title="Click to ask me anything">
+      <img id="sprite" src="../assets/blob-standby.png" alt="Blob" draggable="false" />
+    </div>
+  </div>
+  <script src="blob.js"></script>
+</body>
+</html>

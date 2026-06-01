@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <link rel="stylesheet" href="chat.css" />
+</head>
+<body>
+  <div class="panel">
+    <header>
+      <div class="title">Blob Agent</div>
+      <button id="close">×</button>
+    </header>
+    <div id="status" class="status"></div>
+    <div class="controls">
+      <button id="mic" type="button">🎤 Talk</button>
+      <label class="speak-toggle">
+        <input id="speak" type="checkbox" checked />
+        Speak replies
+      </label>
+    </div>
+    <div id="log" class="log"></div>
+    <form id="form">
+      <textarea id="input" placeholder="Ask me to do something..." rows="2"></textarea>
+      <button type="submit" id="send">Send</button>
+      <button type="button" id="stop" hidden>Stop</button>
+    </form>
+  </div>
+  <script src="chat.js"></script>
+</body>
+</html>
